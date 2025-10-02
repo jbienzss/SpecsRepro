@@ -1,0 +1,4 @@
+- !<WorldMesh/64f8c403-4bd6-4ffc-9164-b909e87520d2>
+  PackagePath: ""
+  UseNormals: true
+  MeshClassificationFormat: PerVertexFast

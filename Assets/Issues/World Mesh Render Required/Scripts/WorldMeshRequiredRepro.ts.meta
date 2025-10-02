@@ -1,0 +1,48 @@
+- !<AssetImportMetadata/546463fd-5184-4b7e-a7b2-ef9c36477c04>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 125c2a2c-47c3-4ef9-9ce1-fb659b765eb0
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 125c2a2c-47c3-4ef9-9ce1-fb659b765eb0
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 174fb537-9ed8-4f96-852d-d9de9d60b70c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/174fb537-9ed8-4f96-852d-d9de9d60b70c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: ffce6450-aa6c-48a9-8a1f-45fc72082844
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    deviceTracking: false
+    logText: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - deviceTracking: !<reference.DeviceTracking> 00000000-0000-0000-0000-000000000000
+      logText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"group_start", "label":"Simulation Inputs"}'
+    - '// @input Component.DeviceTracking deviceTracking {"hint":"Provides world mesh raycasting capabilities"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"UI Controls"}'
+    - '// @input Component.Text logText {"hint":"Log text control"}'
+    - '// @ui {"widget":"group_end"}'
