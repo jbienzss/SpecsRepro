@@ -1,9 +1,6 @@
 @component
 export class WorldMeshRequiredRepro extends BaseScriptComponent {
     /* #region [Input Properties] */
-    /**
-     * Required input objects for the acoustic simulation
-     */
     @ui.group_start('Simulation Inputs')
     @input
     @hint("Provides world mesh raycasting capabilities")
